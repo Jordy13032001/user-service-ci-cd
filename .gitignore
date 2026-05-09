@@ -1,6 +1,14 @@
 HELP.md
 .gradle
 build/
+*.class
+*.jar
+*.log
+.env*
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
